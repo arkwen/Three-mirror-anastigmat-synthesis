@@ -13,7 +13,9 @@
 7. data/data.step — исходная STEP-модель, переименованная в data.step.
 8. reports/receiver_layout.png — схема приёмной линейки.
 9. zemax/README.md — краткая последовательность сборки модели в OpticStudio.
-10. legacy/ — прежние скрипты, сохранённые как архив.
+10. docs/design_choice_bioscan3.pdf — исходный документ с выбором оптической схемы.
+11. docs/technical_specification_bioscan3.docx — исходное ТЗ «Биоскан-3».
+12. legacy/ — прежние скрипты, сохранённые как архив.
 
 ## Запуск
 
@@ -40,6 +42,9 @@ ABCD-модель проверяет первый порядок, сканиро
       data.step
       mirror_equations.md
       step_baseline.md
+    docs/
+      design_choice_bioscan3.pdf
+      technical_specification_bioscan3.docx
     legacy/
       README.md
       make_zemax_package.py
